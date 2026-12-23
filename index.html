@@ -3,46 +3,69 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="王筱涵的個人介紹頁，展現學習態度、工作特質與專業技能。">
-  <title>王筱涵｜個人簡介</title>
+  <meta name="description" content="王筱涵的聖誕主題個人介紹頁。">
+  <title>王筱涵｜聖誕個人簡介</title>
   <style>
     :root {
       color-scheme: light;
-      --ink: #171717;
-      --muted: #666;
-      --line: #cfcfcf;
-      --paper: #fff;
-      --background: #ededed;
+      --pine: #173d32;
+      --pine-light: #eaf0ec;
+      --berry: #9d2938;
+      --gold: #b99a58;
+      --ink: #27332d;
+      --muted: #69736c;
+      --line: #d9dfd9;
+      --paper: #fffefa;
+      --background: #e9eee9;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
       padding: 40px 18px;
-      background: var(--background);
+      background:
+        radial-gradient(circle at 12% 12%, rgb(255 255 255 / 85%) 0 2px, transparent 3px),
+        radial-gradient(circle at 88% 28%, rgb(255 255 255 / 80%) 0 2px, transparent 3px),
+        var(--background);
+      background-size: 54px 54px, 72px 72px, auto;
       color: var(--ink);
       font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
       line-height: 1.8;
     }
     .document {
+      position: relative;
+      overflow: hidden;
       width: min(100%, 820px);
       margin: 0 auto;
-      padding: 64px 72px;
+      padding: 58px 72px;
       background: var(--paper);
-      border: 1px solid #d8d8d8;
-      box-shadow: 0 8px 28px rgb(0 0 0 / 7%);
+      border: 1px solid #d7dfd7;
+      border-top: 7px solid var(--berry);
+      box-shadow: 0 12px 34px rgb(23 61 50 / 10%);
     }
+    .document::before, .document::after {
+      position: absolute;
+      top: 18px;
+      color: var(--gold);
+      font-size: 1.35rem;
+      content: "✦";
+    }
+    .document::before { left: 24px; }
+    .document::after { right: 24px; }
     header {
-      padding-bottom: 28px;
-      border-bottom: 2px solid var(--ink);
+      padding: 10px 0 28px;
+      border-bottom: 2px solid var(--pine);
+      text-align: center;
     }
     .eyebrow {
       margin: 0 0 10px;
-      color: var(--muted);
-      font-size: .82rem;
-      letter-spacing: .2em;
+      color: var(--berry);
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .24em;
     }
     h1 {
       margin: 0;
+      color: var(--pine);
       font-size: clamp(2rem, 6vw, 2.8rem);
       font-weight: 700;
       letter-spacing: .12em;
@@ -50,13 +73,25 @@
     .subtitle {
       margin: 8px 0 0;
       color: var(--muted);
+      letter-spacing: .16em;
+    }
+    .greeting {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 4px 16px;
+      border: 1px solid var(--gold);
+      border-radius: 999px;
+      color: var(--berry);
+      font-size: .82rem;
       letter-spacing: .12em;
     }
     section { margin-top: 34px; }
     h2 {
       margin: 0 0 14px;
-      padding-bottom: 8px;
+      padding: 0 0 8px 12px;
       border-bottom: 1px solid var(--line);
+      border-left: 4px solid var(--berry);
+      color: var(--pine);
       font-size: 1.08rem;
       letter-spacing: .12em;
     }
@@ -72,31 +107,36 @@
     .traits li {
       padding: 12px 16px;
       border: 1px solid var(--line);
+      border-radius: 5px;
+      background: var(--pine-light);
+      color: var(--pine);
       font-weight: 600;
       letter-spacing: .08em;
     }
+    .traits li::before { content: "✧  "; color: var(--berry); }
     .skills { display: grid; gap: 14px; }
     .skill {
       display: flex;
       justify-content: space-between;
       gap: 20px;
       padding-bottom: 10px;
-      border-bottom: 1px dotted var(--line);
+      border-bottom: 1px dotted var(--gold);
     }
-    .skill strong { font-weight: 600; }
+    .skill strong { color: var(--pine); font-weight: 700; }
     .skill span { color: var(--muted); text-align: right; }
     footer {
       margin-top: 46px;
-      padding-top: 16px;
-      border-top: 1px solid var(--ink);
+      padding-top: 18px;
+      border-top: 1px solid var(--pine);
       color: var(--muted);
       font-size: .82rem;
       text-align: center;
-      letter-spacing: .08em;
+      letter-spacing: .1em;
     }
+    .holly { color: var(--berry); }
     @media (max-width: 600px) {
       body { padding: 16px 10px; }
-      .document { padding: 36px 24px; }
+      .document { padding: 42px 24px; }
       .traits { grid-template-columns: 1fr; }
       .skill { flex-direction: column; gap: 2px; }
       .skill span { text-align: left; }
@@ -110,9 +150,10 @@
 <body>
   <main class="document">
     <header>
-      <p class="eyebrow">PERSONAL PROFILE</p>
+      <p class="eyebrow">MERRY CHRISTMAS · PERSONAL PROFILE</p>
       <h1>王筱涵</h1>
       <p class="subtitle">個人簡介</p>
+      <span class="greeting">✦  Merry Christmas  ✦</span>
     </header>
 
     <section aria-labelledby="about-title">
@@ -157,7 +198,7 @@
       </p>
     </section>
 
-    <footer>王筱涵｜個人介紹</footer>
+    <footer><span class="holly">❄</span> 王筱涵｜個人介紹 <span class="holly">❄</span></footer>
   </main>
 </body>
 </html>
