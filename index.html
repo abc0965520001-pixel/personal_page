@@ -88,6 +88,34 @@
       font-size: .82rem;
       letter-spacing: .12em;
     }
+
+    .scale-up-hor-left {
+      display: inline-block;
+      transform-origin: 0% 0%;
+      animation: scale-up-hor-left 0.4s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
+    }
+    @keyframes scale-up-hor-left {
+      0% { transform: scaleX(0.4); transform-origin: 0% 0%; }
+      100% { transform: scaleX(1); transform-origin: 0% 0%; }
+    }
+    .animista-text {
+      margin: 24px auto 0;
+      padding: 12px 18px;
+      width: fit-content;
+      max-width: 100%;
+      border: 1px solid var(--gold);
+      border-radius: 6px;
+      background: var(--pine-light);
+      color: var(--berry);
+      font-size: clamp(1.05rem, 3vw, 1.35rem);
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-align: center;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .scale-up-hor-left { animation: none; }
+    }
+
     section { margin-top: 34px; }
     h2 {
       margin: 0 0 14px;
@@ -159,6 +187,8 @@
       <p class="eyebrow">MERRY CHRISTMAS · PERSONAL PROFILE</p>
       <div class="profile-head"><img class="profile-photo" src="assets/profile-photo.jpg" alt="王筱涵的個人頭像"><div><h1>王筱涵</h1><p class="subtitle">個人簡介</p><span class="greeting">✦  Merry Christmas  ✦</span></div></div>
     </header>
+
+    <p class="animista-text scale-up-hor-left">人生無常大腸包小腸</p>
 
     <section aria-labelledby="about-title">
       <h2 id="about-title">一、個人簡介</h2>
